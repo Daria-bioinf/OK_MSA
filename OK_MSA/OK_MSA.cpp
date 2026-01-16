@@ -1,4 +1,6 @@
-﻿#include <iostream>
+﻿//projekt OK_MSA - Daria Piskovtseva i Yuliya Shershen
+
+#include <iostream>
 #include <vector>
 #include <string>
 #include <algorithm>
